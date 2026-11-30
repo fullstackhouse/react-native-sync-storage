@@ -6960,9 +6960,9 @@ __metadata:
   linkType: hard
 
 "flatted@npm:^3.2.9":
-  version: 3.3.3
-  resolution: "flatted@npm:3.3.3"
-  checksum: 8c96c02fbeadcf4e8ffd0fa24983241e27698b0781295622591fc13585e2f226609d95e422bcf2ef044146ffacb6b68b1f20871454eddf75ab3caa6ee5f4a1fe
+  version: 3.5.0
+  resolution: "flatted@npm:3.5.0"
+  checksum: 914b49634b76260f4bc9b0fa2d5be7fd82347b6b8d967becbbfa47bb551017c3a892f6ac568da3351ae09f2daef40e32a603c23cc247b6dcb422123af9cc0187
   languageName: node
   linkType: hard
 
